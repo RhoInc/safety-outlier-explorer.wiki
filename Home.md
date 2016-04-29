@@ -29,5 +29,5 @@ Click [here]() _coming soon_ to open an interactive version of the chart shown h
 
 #Examples
 
-- [Results over Time chart using Sample Data]() _coming soon_
+- [Outlier Explorer chart using Sample Data]() _coming soon_
 
