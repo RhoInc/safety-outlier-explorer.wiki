@@ -5,7 +5,7 @@ ae-outlier-explorer is a JavaScript library, built using Webcharts ([1](https://
 #Typical Usage
 A typical chart created with ae-outlier-explorer looks like this when it is first loaded: 
 
-![Example](https://github.com/RhoInc/safety-results-over-time/wiki/img/example.PNG)
+![Example](https://github.com/RhoInc/safety-outlier-explorer.wiki/Pics/Outlier_Pic.JPG)
 
 The code to initialize the chart looks like this: 
 
