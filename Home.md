@@ -11,9 +11,9 @@ The code to initialize the chart looks like this:
 
 ```javascript
 
-    var div = 'body';
-    var settings = {       
-        time_col: "VISITDY",
+   var div = 'body';
+    var settings = {
+        time_cols: ["VISITDY","VISITNUM"],
         measure_col: "test",
         value_col: "stresn",
         unit_col: "stresu"
@@ -21,7 +21,7 @@ The code to initialize the chart looks like this:
 
     var dataFile = 'labs_vitals.csv';
     d3.csv(dataFile, function (data){
-        safetyResultsOverTime(div, settings).init(data);
+        safetyOutlierExplorer(div, settings).init(data);
     });
 ```
 
