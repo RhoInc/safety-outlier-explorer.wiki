@@ -25,9 +25,8 @@ The code to initialize the chart looks like this:
     });
 ```
 
-Click [here]() _coming soon_ to open an interactive version of the chart shown here. 
+Click [here](http://bl.ocks.org/jwildfire/5633141e5b73e8521b719ac0a2f8d24f) to open an interactive version of the chart shown here. 
 
 #Examples
 
-- [Outlier Explorer chart using Sample Data]() _coming soon_
-
+- [Outlier Explorer chart using Sample Data](http://bl.ocks.org/jwildfire/5633141e5b73e8521b719ac0a2f8d24f)
