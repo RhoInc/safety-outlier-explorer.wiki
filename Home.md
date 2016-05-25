@@ -30,3 +30,4 @@ Click [here](http://bl.ocks.org/jwildfire/5633141e5b73e8521b719ac0a2f8d24f) to o
 #Examples
 
 - [Outlier Explorer chart using Sample Data](http://bl.ocks.org/jwildfire/5633141e5b73e8521b719ac0a2f8d24f)
+- [Outlier Explorer example for ChartFoundry build](http://bl.ocks.org/jwildfire/63452005af4db0034cf2b0f03d64052e)
