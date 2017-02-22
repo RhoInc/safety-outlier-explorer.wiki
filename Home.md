@@ -57,6 +57,10 @@ The chart can be configured to facilitate non-standard data formats and to alter
             height: 75}
         };
 
+    d3.csv('ADBDS.csv', function(data) {
+        safetyOutlierExplorer('body', settings).init(data);
+    });
+
 ```
 
 Click [here](http://bl.ocks.org/jwildfire/5633141e5b73e8521b719ac0a2f8d24f) to open an interactive example of the Safety Outlier Explorer.
