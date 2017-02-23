@@ -64,9 +64,8 @@ The chart can be configured to facilitate non-standard data formats and to alter
 
 ```
 
-Click [here](http://bl.ocks.org/jwildfire/5633141e5b73e8521b719ac0a2f8d24f) to open an interactive example of the Safety Outlier Explorer.
+Click [here](https://rhoinc.github.io/viz-library/examples/0008-safetyExplorer-default/safety-outlier-explorer/) to open an interactive example of the Safety Outlier Explorer.
 
 # Examples
 
-- [Outlier Explorer chart using Sample Data](http://bl.ocks.org/jwildfire/5633141e5b73e8521b719ac0a2f8d24f)
-- [Outlier Explorer example for ChartFoundry build](http://bl.ocks.org/jwildfire/63452005af4db0034cf2b0f03d64052e)
+- [Outlier Explorer chart using Sample Data](https://rhoinc.github.io/viz-library/examples/0008-safetyExplorer-default/safety-outlier-explorer/)
