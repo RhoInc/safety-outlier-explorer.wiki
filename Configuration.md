@@ -33,6 +33,7 @@ field in the `data` object containing the unique ID for the participant
 
 
 
+
 ## config.time_cols
 `array`
 
@@ -162,14 +163,14 @@ array of objects defining categorical data filters to be included with the histo
 
 
 
-## filters[].value_col
+### filters[].value_col
 `character`
 
 field in the `data` object to be used for the filter; all values treated as categorical
 
 
 
-## filters[].label
+### filters[].label
 `character`
 
 filter label
