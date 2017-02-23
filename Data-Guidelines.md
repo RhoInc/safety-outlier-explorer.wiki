@@ -8,7 +8,7 @@ The chart expects an [ADaM-esque](https://www.cdisc.org/system/files/members/sta
 The following columns are expected in a data file used to create an instance of Safety Outlier Explorer.
 
 | Settings Variable      | Description               | Default | Required? |
-|------------------------|---------------------------|---------|-----------|
+|:-----------------------|:--------------------------|:--------|:----------|
 | id_col                 | Unique Subject Identifier | USUBJID | Y         |
 | time_cols[0].value_col | Study Day of Visit        | ADY     | Y         |
 | time_cols[1].value_col | Visit Number              | VISITN  | Y         |
