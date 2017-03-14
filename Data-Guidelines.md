@@ -105,27 +105,3 @@ The following data specs and chart settings can be used to create a chart with s
         ,multiples_sizing: {width: 250,height: 75}
     };
 ```
-
-
-
-# Data Specification for Default Chart
-
-The following columns are expected in a data file used to create an instance of Safety Outlier Explorer.
-
-| Settings Variable      | Description               | Default | Required? |
-|:-----------------------|:--------------------------|:--------|:----------|
-| id_col                 | Unique Subject Identifier | USUBJID | Y         |
-| time_cols[0].value_col | Study Day of Visit        | ADY     | Y         |
-| time_cols[1].value_col | Visit Number              | VISITN  | Y         |
-| time_cols[2].value_col | Visit Name                | VISIT   | Y         |
-| measure_col            | Name of Measure or Test   | TEST    | Y         |
-| value_col              | Result or Finding         | STRESN  | Y         |
-| unit_col               | Units                     | STRESU  | Y         |
-| normal_col_low         | Normal Range Lower Limit  | STRNLO  |           |
-| normal_col_high        | Normal Range Upper Limit  | STRNHI  |           |
-| details[0].value_col   | Age                       | AGE     |           |
-| details[1].value_col   | Sex                       | SEX     |           |
-| details[2].value_col   | Race                      | RACE    |           |
-
-No customization is needed to initialize a chart when the `data` object contains all default variables above.
-Just pass an empty object (`{}`) for `settings` and initialize the chart like so: `safetyOutlierExplorer('body', {}).init(data)`.
