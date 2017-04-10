@@ -146,7 +146,7 @@ field in the `data` object containing the upper limit of the normal range
 ## config.start_value
 `string`
 
-value of `config.measure_col` to be rendered in the histogram and shown in the measures control when the page loads
+value of `config.measure_col` to be rendered in the plot and shown in the measures control when the page loads
 
 **default:** `null` (first value in data)
 
