@@ -1,32 +1,31 @@
-# Technical Documentation
+# Functional Specifications
 
-## Functional Specifications
-
-### Filter by Measure
+## Filter by Measure
 This drop-down menu is used to filter the lab variable that is displayed in the chart. The default measure is set to the first variable in the data set, but the default value can be adjusted to any measure upon the project team's request. Users can select any pre-defined measure in this filter.  Selecting a measure will display the data points associated with that measure and will display the visits that the measure is collected at underneath the chart.
 	
-### Filter by pre-selected characteristics
+## Filter by pre-selected characteristics
 The chart can be configured to have any number of data filters. Each specified filter has a drop-down menu that is used to filter the visit data that is displayed in the chart.
 
-### Total Participants Shown
+## Total Participants Shown
 Displayed under the header, this statement provides the total number of participants in the data set in integers as well as the percentage of participants shown to one decimal place. In the default view, all participant data is included in the chart, or 100%, unless the project team requests otherwise. When filters are used, the data shown in the histogram is manipulated and the number of participant records shown at the top of the page may increase or decrease, depending on the variable selected. 
 	
-### Change the X-axis
+## Change the X-axis
 The chart contains a toggle that controls the display of the x-axis. Users can view the x-axis data by study day, visit, or visit number. The x-axis displays the data point at which the measure data is collected and manipulating it changes the scale at which the measure data is plotted. Study day, visit, or visit number can be chosen for a given measure, but the chart default is to show the x-axis by study day.
 	
-### View Small Multiples
+## View Small Multiples
 Clicking a data point will open a listing of small multiples below the chart that contains a detailed listing of all of the participant's records. This linked table contains small charts for each measure captured in the data set as well as the participant's subject ID, age, sex, and race. When the listing appears, the data points selected will appear in a continuous gray line inside of the chart. When a user clicks outside of the selected data point, the gray line disappears along with the detailed listing.
 	
 Clicking a data point will perform 2 actions:
 * Display the raw data records, including the subject identifier, age, race, sex, and small data renderings of each measure captured in the data set 
 * Create a gray line to connect the selected data points
 
-## Regression Tests
-
+# Regression Tests
 - Confirm that the number and percentage of participants is captured above the chart
 - Confirm that selecting the Measure filter changes the distribution of observations
-- Confirm that the X-axis filter changes the x-axis to the selected variable
-- Confirm that using a combination of filters will apply the appropriate changes to the data
+- Confirm that the x-axis filter changes the x-axis to the selected variable
+- Confirm that entering a value into the Y-axis Lower Limit box and clicking outside of the box updates the lower limit of the y-axis
+- Confirm that entering a value into the Upper Limit box and clicking outside of the box updates the upper limit of the y-axis
+- Confirm the selecting the y-axis reset button returns the chart to the default values for that measure
 - Confirm that clicking on a data point applies a grey highlight all of the participant's data points
 - Confirm that clicking on a data point opens a detailed listing of a participant's data beneath the chart
 - Confirm that the listing contains subject-level demographic data (age, sex, race)
