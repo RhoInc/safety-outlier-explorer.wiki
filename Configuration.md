@@ -1,9 +1,9 @@
-The most straightforward way to customize the Safety Results Over Time is by using a configuration object whose properties describe the behavior and appearance of the chart. Since the Safety Results Over Time is a Webcharts `chart` object, many default Webcharts settings are set in the [defaultSettings.js file](https://github.com/RhoInc/safety-results-over-time/blob/master/src/defaultSettings.js) as [described below](#Webcharts-Settings). Refer to the [Webcharts documentation](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration) for more details on these settings.
+The most straightforward way to customize the Safety Outlier Explorer is by using a configuration object whose properties describe the behavior and appearance of the chart. Since the Safety Outlier Explorer is a Webcharts `chart` object, many default Webcharts settings are set in the [defaultSettings.js file](https://github.com/RhoInc/safety-outlier-explorer/blob/master/src/defaultSettings.js) as [described below](#Webcharts-Settings). Refer to the [Webcharts documentation](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration) for more details on these settings.
 
-In addition to the standard Webcharts settings several custom settings not available in the base Webcharts library have been added to the Safety Results Over Time to facilitate data mapping and other custom functionality. These custom settings are described in detail below. All defaults can be overwritten by users.
+In addition to the standard Webcharts settings several custom settings not available in the base Webcharts library have been added to the Safety Outlier Explorer to facilitate data mapping and other custom functionality. These custom settings are described in detail below. All defaults can be overwritten by users.
 
 # Renderer-specific settings
-The sections below describe each safety-results-over-time setting as of version 2.2.0.
+The sections below describe each safety-outlier-explorer setting as of version 2.2.0.
 
 ## settings.id_col
 `string`
@@ -14,52 +14,42 @@ unique identifier variable name
 
 
 
-## settings.time_settings
-`object`
+## settings.time_cols
+`array`
 
 visit metadata
 
-## settings.time_settings.value_col
+**default:** none
+
+### settings.time_cols[].value_col
 `string`
 
 Visit variable name
 
-**default:** `"VISIT"`
-
-## settings.time_settings.label
+### settings.time_cols[].label
 `string`
 
 Visit variable label
 
-**default:** `"Visit"`
-
-## settings.time_settings.order_col
+### settings.time_cols[].order_col
 `string`
 
 Visit ordering variable name
 
-**default:** `"VISITNUM"`
-
-## settings.time_settings.order
+### settings.time_cols[].order
 `array`
 
 Visit order
 
-**default:** none
-
-## settings.time_settings.rotate_tick_labels
+### settings.time_cols[].rotate_tick_labels
 `boolean`
 
 Rotate tick labels 45 degrees?
 
-**default:** `"true"`
-
-## settings.time_settings.vertical_space
+### settings.time_cols[].vertical_space
 `number`
 
 Rotated tick label spacing
-
-**default:** `"100"`
 
 
 
@@ -136,49 +126,43 @@ Variable label
 
 
 
-## settings.groups
+## settings.details
 `array`
 
-an array of grouping variables and associated metadata
+an array of ID-level variables and associated metadata
 
 **default:** none
 
-### settings.groups[].value_col
+### settings.details[].value_col
 `string`
 
 Variable name
 
-### settings.groups[].label
+### settings.details[].label
 `string`
 
 Variable label
 
 
 
-## settings.boxplots
-`boolean`
+## settings.multiples_sizing
+`object`
 
-controls initial display of box plots
+width and height of small multiples
 
-**default:** `"true"`
+## settings.multiples_sizing.width
+`number`
 
+Width
 
+**default:** `"300"`
 
-## settings.violins
-`boolean`
+## settings.multiples_sizing.height
+`number`
 
-controls initial display of violin plots
+Height
 
-**default:** none
-
-
-
-## settings.missingValues
-`array`
-
-an array of strings that identify missing values in both the measure and result variables
-
-**default:** ["", "NA", "N/A"]
+**default:** `"100"`
 
 
 
@@ -222,38 +206,45 @@ The object below contains each Webcharts setting as of version 2.2.0.
 ```
 {
     x: {
-        column: null, // set in syncSettings()
-        type: 'ordinal',
-        label: null,
-        behavior: 'flex',
-        sort: 'alphabetical-ascending',
-        tickAttr: null
+        column: null, //set in syncSettings()
+        type: null, //set in syncSettings()
+        behavior: 'flex'
     },
     y: {
-        column: null, // set in syncSettings()
-        type: 'linear',
-        label: null,
-        behavior: 'flex',
+        column: null, //set in syncSettings()
         stat: 'mean',
+        type: 'linear',
+        label: 'Value',
+        behavior: 'flex',
         format: '0.2f'
     },
     marks: [
         {
+            per: null, //set in syncSettings()
             type: 'line',
-            per: null, // set in syncSettings()
             attributes: {
-                'stroke-width': 2,
-                'stroke-opacity': 1,
-                display: 'none'
-            }
+                'stroke-width': 0.5,
+                'stroke-opacity': 0.5,
+                stroke: '#999',
+                'clip-path': 'url(#1)'
+            },
+            tooltip: null //set in syncSettings()
+        },
+        {
+            per: null, //set in syncSettings()
+            type: 'circle',
+            radius: 2,
+            attributes: {
+                'stroke-width': 0.5,
+                'stroke-opacity': 0.5,
+                'fill-opacity': 1,
+                'clip-path': 'url(#1)'
+            },
+            tooltip: null //set in syncSettings()
         }
     ],
-    legend: {
-        mark: 'square'
-    },
-    color_by: null, // set in syncSettings()
     resizable: true,
-    gridlines: 'y',
+    margin: { right: 20 }, //create space for box plot
     aspect: 3
 }
 ```
