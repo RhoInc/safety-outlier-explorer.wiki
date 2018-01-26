@@ -1,296 +1,259 @@
-# Overview
+The most straightforward way to customize the Safety Results Over Time is by using a configuration object whose properties describe the behavior and appearance of the chart. Since the Safety Results Over Time is a Webcharts `chart` object, many default Webcharts settings are set in the [defaultSettings.js file](https://github.com/RhoInc/safety-results-over-time/blob/master/src/defaultSettings.js) as [described below](#Webcharts-Settings). Refer to the [Webcharts documentation](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration) for more details on these settings.
 
-The most straightforward way to customize the Safety Outlier Explorer is by using a configuration object whose properties describe the behavior and appearance of the chart.
-Since the Safety Outlier Explorer is a Webcharts `chart` object, many default Webcharts settings are set in the [defaultSettings.js file](https://github.com/RhoInc/safety-outlier-explorer/blob/master/src/defaultSettings.js) as [described below](#Webcharts-Settings).
-Refer to the [Webcharts documentation](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration) for more details on these settings. 
+In addition to the standard Webcharts settings several custom settings not available in the base Webcharts library have been added to the Safety Results Over Time to facilitate data mapping and other custom functionality. These custom settings are described in detail below. All defaults can be overwritten by users.
 
-In addition to the standard Webcharts settings several custom settings not available in the base Webcharts library have been added to the Safety Outlier Explorer to facilitate data mapping and other custom functionality.
-These custom settings are described in detail below.
-All defaults can be overwritten by users.
+# Renderer-specific settings
+The sections below describe each safety-results-over-time setting as of version 2.2.0.
 
-
-
-
-
-
-
-# config
-`object`
-
-an object whose properties describe the chart in its entirety, including axes, labels, marks to be drawn, etc.
-
-
-
-
-
-## config.id_col
+## settings.id_col
 `string`
 
-field in the `data` object containing the unique ID for the participant
+unique identifier variable name
 
 **default:** `"USUBJID"`
 
 
 
+## settings.time_settings
+`object`
 
+visit metadata
 
-## config.time_cols
+## settings.time_settings.value_col
+`string`
+
+Visit variable name
+
+**default:** `"VISIT"`
+
+## settings.time_settings.label
+`string`
+
+Visit variable label
+
+**default:** `"Visit"`
+
+## settings.time_settings.order_col
+`string`
+
+Visit ordering variable name
+
+**default:** `"VISITNUM"`
+
+## settings.time_settings.order
 `array`
 
-array of objects defining the x-axis configuration
+Visit order
 
+**default:** none
 
-
-### time_cols[].value_col
-`string`
-
-field in the `data` object containing the timing of the measure
-
-**default:** `'DY'`, `'VISITN'`, `'VISIT'`
-
-
-
-### time_cols[].type
-`string`
-
-the type of the timing field, `linear` or `ordinal`
-
-**default:** `'linear'`, `'ordinal'`, `'ordinal'`
-
-
-
-### time_cols[].label
-`string`
-
-x-axis label
-
-**default:** `'Study Day'`, `'Visit Number'`, `'Visit'`
-
-
-
-### time_cols[].rotate_tick_labels
+## settings.time_settings.rotate_tick_labels
 `boolean`
 
-rotate x-axis tick labels 45°?
+Rotate tick labels 45 degrees?
 
-**default:** `false`, `false`, `true`
+**default:** `"true"`
 
-
-
-### time_cols[].vertical_space
+## settings.time_settings.vertical_space
 `number`
 
-vertical offset to from bottom of chart to create space for rotated tick labels
+Rotated tick label spacing
 
-**default:** `0`, `0`, `100`
-
-
+**default:** `"100"`
 
 
 
-## config.measure_col
+## settings.measure_col
 `string`
 
-field in the `data` object containing the name of the outcome (example values: 'Temperature', 'Red blood cell count', 'Sodium')
+measure variable name
 
 **default:** `"TEST"`
 
 
 
-
-
-## config.value_col
-`character`
-
-field in the `data` object containing numeric results; non-numeric values found in the data are removed with a notification thrown to the log
-
-**default:** `"STRESN"`
-
-
-
-
-
-## config.unit_col
+## settings.unit_col
 `string`
 
-field in the `data` object containing the units for the values specified in `config.measure_col` (example values: '°C', 'x10¹²/L', 'mmol/L')
+measure unit variable name
 
 **default:** `"STRESU"`
 
 
 
-
-
-## config.normal_col_low
+## settings.value_col
 `string`
 
-field in the `data` object containing the lower limit of the normal range
+result variable name
+
+**default:** `"STRESN"`
+
+
+
+## settings.normal_col_low
+`string`
+
+LLN variable name
 
 **default:** `"STNRLO"`
 
 
 
-
-
-## config.normal_col_high
+## settings.normal_col_high
 `string`
 
-field in the `data` object containing the upper limit of the normal range
+ULN variable name
 
 **default:** `"STNRHI"`
 
 
 
-
-
-## config.start_value
+## settings.start_value
 `string`
 
-value of `config.measure_col` to be rendered in the plot and shown in the measures control when the page loads
+value of measure to display initially
 
-**default:** `null` (first value in data)
-
-
+**default:** none
 
 
 
-## config.filters
+## settings.filters
 `array`
 
-array of objects defining categorical data filters to be included with the histogram
+an array of filter variables and associated metadata
 
-**default:** `null`
+**default:** none
 
-
-
-### filters[].value_col
-`character`
-
-field in the `data` object to be used for the filter; all values treated as categorical
-
-
-
-### filters[].label
-`character`
-
-filter label
-
-
-
-
-
-## config.custom_marks
-`array`
-
-array of [Webcharts mark objects](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration#configmarks) to be plotted along with the default Safety Outlier Explorer marks
-
-**default:** `null`
-
-
-
-
-
-## config.details
-`array`
-
-array of objects specifying participant-level characteristics which appear above the small multiples
-
-
-
-### details[].value_col
+### settings.filters[].value_col
 `string`
 
-field in the `data` object to be shown in the details table
+Variable name
 
-**default:** `'AGE', 'SEX', 'RACE'`
-
-
-
-### details[].label
+### settings.filters[].label
 `string`
 
-details table row descriptor
-
-**default:** `'Age', 'Sex', 'Race'`
+Variable label
 
 
 
+## settings.groups
+`array`
 
+an array of grouping variables and associated metadata
 
-## config.multiples_sizing
-`object`
+**default:** none
 
-absolute sizing of the small multiples
+### settings.groups[].value_col
+`string`
 
+Variable name
 
+### settings.groups[].label
+`string`
 
-### multiples_sizing.width
-`number`
-
-width of each small multiple
-
-**default:** `300`
-
-
-
-### multiples_sizing.height
-`number`
-
-height of each small multiple
-
-**default:** `100`
+Variable label
 
 
 
+## settings.boxplots
+`boolean`
+
+controls initial display of box plots
+
+**default:** `"true"`
 
 
 
+## settings.violins
+`boolean`
 
-# Webcharts Settings
+controls initial display of violin plots
 
-Many Webcharts appearance settings are set by default in the [defaultSettings.js file](https://github.com/RhoInc/safety-outlier-explorer/blob/master/src/defaultSettings.js). Defaults are as follows, and can be overwritten by the user: 
+**default:** none
 
-```javascript
 
-  //Standard webCharts settings
+
+## settings.missingValues
+`array`
+
+an array of strings that identify missing values in both the measure and result variables
+
+**default:** ["", "NA", "N/A"]
+
+
+
+## settings.visits_without_data
+`boolean`
+
+controls display of visits without data for the current measure
+
+**default:** none
+
+
+
+## settings.unscheduled_visits
+`boolean`
+
+controls display of unscheduled visits
+
+**default:** none
+
+
+
+## settings.unscheduled_visit_pattern
+`string`
+
+a regular expression that identifies unscheduled visits
+
+**default:** `"/unscheduled|early termination/i"`
+
+
+
+## settings.unscheduled_visits_values
+`array`
+
+an array of strings that identify unscheduled visits; overrides unscheduled_visit_pattern
+
+**default:** none
+
+# Webcharts-specific settings
+The object below contains each Webcharts setting as of version 2.2.0.
+
+```
+{
     x: {
-        column: null, // set to settings.time_cols[0].value_col
-        type: null, // set to settings.time_cols[0].type
-        behavior: 'flex'
+        column: null, // set in syncSettings()
+        type: 'ordinal',
+        label: null,
+        behavior: 'flex',
+        sort: 'alphabetical-ascending',
+        tickAttr: null
     },
     y: {
-        column: null, // set to settings.start_value or the first measure that appears in the data
-        stat: 'mean',
+        column: null, // set in syncSettings()
         type: 'linear',
-        label: 'Value',
+        label: null,
         behavior: 'flex',
+        stat: 'mean',
         format: '0.2f'
     },
     marks: [
         {
-            per: null, // set to [settings.id_col, settings.measure_col]
             type: 'line',
+            per: null, // set in syncSettings()
             attributes: {
-                'stroke-width': .5, 
-                'stroke-opacity': .5,
-                'stroke': '#999'
-            },
-            tooltip: null // set to settings.id_col
-        },
-        {
-            per: null, // set to [settings.id_col, settings.measure_col, settings.time_cols[0].value_col, settings.value_col]
-            type: 'circle',
-            radius: 2,
-            attributes: {
-                'stroke-width': .5, 
-                'stroke-opacity': .5,
-                'fill-opacity': 1
-            },
-            tooltip: null // set with settings.id_col, settings.value_col, settings.unit_col, and settings.x.column
+                'stroke-width': 2,
+                'stroke-opacity': 1,
+                display: 'none'
+            }
         }
     ],
+    legend: {
+        mark: 'square'
+    },
+    color_by: null, // set in syncSettings()
     resizable: true,
-    margin: {right: 20}, // create space for box plot
+    gridlines: 'y',
     aspect: 3
-
+}
 ```
