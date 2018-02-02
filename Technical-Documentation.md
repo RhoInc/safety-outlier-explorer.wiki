@@ -18,6 +18,11 @@ Users are able to adjust the lower limit of the y-axis by manipulating the input
 ## Reset Y-axis limits
 Users can change the upper and lower y-axis limits back to the default values for a measure by selecting the "Reset Limits" button. Pressing the button will erase the current values in the upper and lower limit boxes and replace them with defaults. The chart below will also reflect the changes and will show the default axes.
 
+## View Visits Without Data
+Users can select the checkbox to view visits that do not contain data. Checking the box will show a timepoint for the visit. Unchecking the checkbox will hide the timepoint for visits without data; visits without data are hidden on default.
+
+## View Unscheduled Visits
+Users can select the checkbox to view data that is not associated with a scheduled visit. Checking the box will show a timepoint for the unscheduled visit and its associated data. Unselecting the checkbox will hide the unscheduled visit timepoint and its data; unscheduled visits are hidden on default.
 	
 ## View Small Multiples
 Clicking a data point will open a listing of small multiples below the chart that contains a detailed listing of all of the participant's records. This linked table contains small charts for each measure captured in the data set as well as the participant's subject ID, age, sex, and race. When the listing appears, the data points selected will appear in a continuous gray line inside of the chart. When a user clicks outside of the selected data point, the gray line disappears along with the detailed listing.
@@ -32,7 +37,11 @@ Clicking a data point will perform 2 actions:
 - Confirm that the x-axis filter changes the x-axis to the selected variable
 - Confirm that entering a value into the Y-axis Lower Limit box and clicking outside of the box updates the lower limit of the y-axis
 - Confirm that entering a value into the Upper Limit box and clicking outside of the box updates the upper limit of the y-axis
-- Confirm the selecting the y-axis reset button returns the chart to the default values for that measure
+- Confirm that selecting the y-axis reset button returns the chart to the default values for that measure
+- Confirm that checking the "Visits without data" checkbox shows a timepoint for visits with no associated data points
+- Confirm that unchecking the "Visits without data" checkbox hides the timepoint for visits with no associated data points
+- Confirm that checking the "Unscheduled visits" checkbox shows a timepont for unscheduled visits and their associated data
+- Confirm that unchecking the "Unscheduled visits" checkbox hides the timepoint for unscheduled visits and their associated data 
 - Confirm that clicking on a data point applies a grey highlight all of the participant's data points
 - Confirm that clicking on a data point opens a detailed listing of a participant's data beneath the chart
 - Confirm that the listing contains subject-level demographic data (age, sex, race)
