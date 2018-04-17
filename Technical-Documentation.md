@@ -46,7 +46,7 @@ Clicking a data point will perform 2 actions:
 - Confirm that unchecking the "Unscheduled visits" checkbox hides the timepoint for unscheduled visits and their associated data 
 - Confirm that clicking on a data point applies a grey highlight all of the participant's data points
 - Confirm that clicking on a data point opens a detailed listing of a participant's data beneath the chart
-- Confirm that the listing contains subject-level demographic data (age, sex, race)
+- Confirm that the listing contains subject-level demographic data (Age appears by default, can add Sex, Race, etc. as Participant Details)
 - Confirm that the listing contains subject-level information about measures and and visits
 ### Normal Range Controls
 - Confirm that a dropdown labeled Normal range method appears in the controls section with four options: None, LLN-ULN, Standard Deviation, and Quantiles.
