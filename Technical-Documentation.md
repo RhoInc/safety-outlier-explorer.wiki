@@ -32,8 +32,6 @@ Clicking a data point will perform 2 actions:
 * Create a gray line to connect the selected data points
 
 # Regression Tests
-
-### Chart
 - Confirm that the number and percentage of participants is captured above the chart
 - Confirm that selecting the Measure filter changes the distribution of observations
 - Confirm that the x-axis filter changes the x-axis to the selected variable
@@ -48,15 +46,11 @@ Clicking a data point will perform 2 actions:
 - Confirm that clicking on a data point opens a detailed listing of a participant's data beneath the chart
 - Confirm that the listing contains subject-level demographic data (Age appears by default, can add Sex, Race, etc. as Participant Details)
 - Confirm that the listing contains subject-level information about measures and and visits
-### Normal Range Controls
 - Confirm that a dropdown labeled Normal range method appears in the controls section with four options: None, LLN-ULN, Standard Deviation, and Quantiles.
 - Confirm that selecting Standard Deviation displays a text input labeled Number of standard deviations and defaults to 1.96.
 - Confirm that selecting Quantiles displays two text inputs, one for the lower quantile and one for the upper quantile, labeled Lower quantile and Upper quantile respectively, that default to .05 and .95.
-### Tick Rotation
 - Confirm that the x-axis tick labels change rotation angles depending on the x-axis control variable.
-### Append Units
 - Confirm that a unit variable is appended to each measure in the Measure dropdown.
 - Confirm that there is a specified unit variable in the form on the left panel of CAT.
 - Confirm that there are values displayed next to each measure under the specified unit variable in the data set.
-### Darker Lines
 - Confirm that the chart lines, when the scrolled on, darken significantly. When the user removes his/her cursor from the chart line, it should return to its default state.
