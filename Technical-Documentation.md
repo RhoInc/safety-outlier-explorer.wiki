@@ -55,7 +55,7 @@ Clicking a data point will perform 2 actions:
 ### Tick Rotation
 - Confirm that the x-axis tick labels change rotation angles depending on the x-axis control variable.
 ### Append Units
--  Confirm that there is a specified unit variable in the form on the left panel of CAT.
+- Confirm that a unit variable is appended to each measure in the Measure dropdown.
 - Confirm that there is a specified unit variable in the form on the left panel of CAT.
 - Confirm that there are values displayed next to each measure under the specified unit variable in the data set.
 ### Darker Lines
