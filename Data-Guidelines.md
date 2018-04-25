@@ -5,7 +5,7 @@ The chart expects an [ADaM-esque](https://www.cdisc.org/system/files/members/sta
 
 # Default Chart
 
-The following columns are expected in a data file used to create an instance of the safety outlier explorer. A sample chart using this configuration is found [here](https://rhoinc.github.io/viz-library/examples/0008-safetyExplorer-default/safety-outlier-explorer/).
+The following columns are expected in a data file used to create an instance of the safety outlier explorer. A sample chart using this configuration is found [here](https://rhoinc.github.io/safety-outlier-explorer/build/test-page/).
 
 ## Data Specification
 
