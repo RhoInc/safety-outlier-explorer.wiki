@@ -3,7 +3,7 @@ The most straightforward way to customize the Safety Outlier Explorer is by usin
 In addition to the standard Webcharts settings several custom settings not available in the base Webcharts library have been added to the Safety Outlier Explorer to facilitate data mapping and other custom functionality. These custom settings are described in detail below. All defaults can be overwritten by users.
 
 # Renderer-specific settings
-The sections below describe each safety-outlier-explorer setting as of version 2.2.2.
+The sections below describe each safety-outlier-explorer setting as of version 2.3.0.
 
 ## settings.id_col
 `string`
