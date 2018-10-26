@@ -44,11 +44,16 @@ Clicking a data point will perform 2 actions:
 - Confirm that checking the "Visits without data" checkbox shows a timepoint for visits with no associated data points
 - Confirm that unchecking the "Visits without data" checkbox hides the timepoint for visits with no associated data points
 - Confirm that checking the "Unscheduled visits" checkbox shows a timepont for unscheduled visits and their associated data
-- Confirm that unchecking the "Unscheduled visits" checkbox hides the timepoint for unscheduled visits and their associated data 
+- Confirm that unchecking the "Unscheduled visits" checkbox hides the timepoint for unscheduled visits and their associated data
+- Confirm that hovering on a data point displays tooltips for the data point with Subject, value, and visit
+- Confirm that date can be added to the standard tooltip with these settings: {tooltip_cols: [{label:"Date", value_col:"DT"}]}
 - Confirm that clicking on a data point applies a grey highlight all of the participant's data points
 - Confirm that clicking on a data point opens a detailed listing of a participant's data beneath the chart
+- Confirm that points are sent to the back of the canvas when clicked - when a data point contains multiple, overlapping points, multiple clicks will cause the selected participant to rotate to the back and a new particpant to be highlighted and their details shown below the chart.
+- Confirm that the selected participant is displayed in a dropdown with the current participant selected
 - Confirm that the listing contains subject-level demographic data (Age appears by default, can add Sex, Race, etc. as Participant Details)
 - Confirm that the listing contains subject-level information about measures and and visits
+- Confirm that you can change the selected participant via the dropdown and the new subject should be highlighted in the main chart and the small multiples should update to reflect that participant's data.
 - Confirm that a dropdown labeled Normal range method appears in the controls section with four options: None, LLN-ULN, Standard Deviation, and Quantiles.
 - Confirm that selecting Standard Deviation displays a text input labeled Number of standard deviations and defaults to 1.96.
 - Confirm that selecting Quantiles displays two text inputs, one for the lower quantile and one for the upper quantile, labeled Lower quantile and Upper quantile respectively, that default to .05 and .95.
