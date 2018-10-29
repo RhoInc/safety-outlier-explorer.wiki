@@ -208,7 +208,12 @@ Variable label
 
 **default:** `"Age"`
 
+## settings.tooltip_cols
+`object`
 
+**added in v2.4**. Takes an array of col/label objects and adds those values to the end of the standard point tooltips. The following would add Date to the tooltip: `{tooltip_cols: [{label:"Date",value_col:"DT"}]};`
+
+**default:** `null`
 
 ## settings.multiples_sizing
 `object`
