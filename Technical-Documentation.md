@@ -64,6 +64,8 @@ Clicking a data point will perform 2 actions:
 - Confirm that the chart lines, when the scrolled on, darken significantly. When the user removes his/her cursor from the chart line, it should return to its default state.
 - Confirm that the right side of the webpage between the controls and the chart a note should appear that details how many records with missing and/or non-numeric results were removed.
 - Confirm that the test dataset already contains missing records. To test non-numeric records edit ADBDS.csv by adding non-numeric values to the STRESN column.
+- Confirm that when clicking the arrows in the y-axis limit inputs, the limits should increment by a reasonable factor of the y-axis range, or roughly 1/15 of the range.  For example, if the range is 150 the increment should be 10 and if the range is 1.5 the increment should be .1.
+- Confirm that the minimum and maximum points are not clipped by the edge of the chart canvas and can be clicked.
 
 **Highlighting**
 - Confirm that adding the following block to the Settings input will add custom marks to the chart:
