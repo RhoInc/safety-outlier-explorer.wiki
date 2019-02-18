@@ -62,3 +62,41 @@ Clicking a data point will perform 2 actions:
 - Confirm that there is a specified unit variable in the form on the left panel of CAT.
 - Confirm that there are values displayed next to each measure under the specified unit variable in the data set.
 - Confirm that the chart lines, when the scrolled on, darken significantly. When the user removes his/her cursor from the chart line, it should return to its default state.
+- Confirm that the right side of the webpage between the controls and the chart a note should appear that details how many records with missing and/or non-numeric results were removed.
+- Confirm that the test dataset already contains missing records. To test non-numeric records edit ADBDS.csv by adding non-numeric values to the STRESN column.
+
+**Highlighting**
+- Confirm that adding the following block to the Settings input will add custom marks to the chart:
+{
+    "custom_marks": [
+        {
+            "per": [
+                "USUBJID",
+                "VISIT",
+                "TEST",
+                "STRESN"
+            ],
+            "type": "circle",
+            "attributes": {
+                "fill": "red",
+                "fill-opacity": 1,
+                "stroke": "black",
+                "stroke-opacity": 1
+            },
+            "radius": 4,
+            "values": {
+                "DY": [
+                    "56",
+                    "112",
+                    "168",
+                    "224",
+                    "280",
+                    "336"
+                ]
+            }
+        }
+    ]
+}
+- Verify that custom marks as well as default marks highlight as expected
+- Verify that custom marks as well as default marks can be clicked
+- Verify that custom marks maintain their visual characteristics, e.g. fill, stroke, etc.
