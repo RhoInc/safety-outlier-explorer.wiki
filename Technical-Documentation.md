@@ -62,10 +62,16 @@ Clicking a data point will perform 2 actions:
 - Confirm that there is a specified unit variable in the form on the left panel of CAT.
 - Confirm that there are values displayed next to each measure under the specified unit variable in the data set.
 - Confirm that the chart lines, when the scrolled on, darken significantly. When the user removes his/her cursor from the chart line, it should return to its default state.
-- Confirm that the right side of the webpage between the controls and the chart a note should appear that details how many records with missing and/or non-numeric results were removed.
-- Confirm that the test dataset already contains missing records. To test non-numeric records edit ADBDS.csv by adding non-numeric values to the STRESN column.
 - Confirm that when clicking the arrows in the y-axis limit inputs, the limits should increment by a reasonable factor of the y-axis range, or roughly 1/15 of the range.  For example, if the range is 150 the increment should be 10 and if the range is 1.5 the increment should be .1.
 - Confirm that the minimum and maximum points are not clipped by the edge of the chart canvas and can be clicked.
+
+**Warnings and Notes**
+- Confirm that the right side of the webpage between the controls and the chart a note should appear that details how many records with missing and/or non-numeric results were removed.
+- Confirm that the test dataset already contains missing records. To test non-numeric records edit ADBDS.csv by adding non-numeric values to the STRESN column.
+- Confirm that a warning appears in the console when an invalid initially displayed measure is entered, i.e. one that doesn't appear in the data. (Fill in some dummy text in the "Initially Displayed Measure" field in Settings)
+- Verify that after entering the dummy text in the "Initially Displayed Measure" field and reloading the chart, that the Measure dropdown defaults to an existent measure
+- Confirm that when entering a valid initially displayed measure but without units, (e.g. Temperature) that a warning appears in the console noting that the specified measure does not include units
+- After entering the measure and reloading the chart, verify the Measure dropdown defaults to the specified measure with units
 
 **Highlighting**
 - Confirm that adding the following block to the Settings input will add custom marks to the chart:
