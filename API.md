@@ -13,4 +13,4 @@ a factory to create a custom [Webcharts chart](https://github.com/RhoInc/Webchar
 
 ## participantsSelected
 
-The custom `participantSelected` event is dispatched to the overall chart wrapper (`chart.wrap`) whenever the details for a given participant are viewed (or cleared) by clicking on a line or point in the chart. The event has a custom `data` property holding an array with the selected ID when a new participant is selected (`["123-456-7"]`) or an empty array when participant details are cleared. 
+The custom `participantsSelected` event is dispatched to the overall chart wrapper (`chart.wrap`) whenever the details for a given participant are viewed (or cleared) by clicking on a line or point in the chart. The event has a custom `data` property holding an array with the selected ID when a new participant is selected (`["123-456-7"]`) or an empty array when participant details are cleared. 
