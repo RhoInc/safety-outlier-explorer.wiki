@@ -49,7 +49,12 @@ Clicking a data point will perform 2 actions:
 - Confirm that date can be added to the standard tooltip with these settings: {tooltip_cols: [{label:"Date", value_col:"DT"}]}
 - Confirm that clicking on a data point applies a dark highlight to all of the participant's data points
 - Confirm that clicking on a data point opens a detailed listing of a participant's data beneath the chart
-- Confirm that points are sent to the back of the canvas when clicked - when a data point contains multiple, overlapping points, multiple clicks will cause the selected participant to rotate to the back and a new particpant to be highlighted and their details shown below the chart.
+- Confirm that when clicking a point that overlaps with another point. 
+- Confirm that all marks (points, lines) associated with that participant should highlight.
+- Confirm that a note should appear beneath the chart detailing which participants have results overlapping with the click mark.
+- Confirm that hovering over any ID in the note should highlight that participant in the chart above.
+- Confirm that clicking any ID in the note should highlight that participant in the chart above and display that participant's measures below.
+- Confirm that with an overlapping point highlighted, changing any control should remove the note but maintain the highlighting of the selected participant.
 - Confirm that the selected participant is displayed in a dropdown with the current participant selected
 - Confirm that the listing contains subject-level demographic data (Age, Sex, and Race appear by default, can add other Participant Details if wanted)
 - Confirm that the listing contains subject-level information about measures and and visits
@@ -64,6 +69,9 @@ Clicking a data point will perform 2 actions:
 - Confirm that the chart lines, when the scrolled on, darken significantly. When the user removes his/her cursor from the chart line, it should return to its default state.
 - Confirm that when clicking the arrows in the y-axis limit inputs, the limits should increment by a reasonable factor of the y-axis range, or roughly 1/15 of the range.  For example, if the range is 150 the increment should be 10 and if the range is 1.5 the increment should be .1.
 - Confirm that the minimum and maximum points are not clipped by the edge of the chart canvas and can be clicked.
+- Confirm that hovering over a point that overlaps with one or more other points yields an additional line in the tooltip: Number of overlapping point(s) = n.
+- Confirm that hovering over a point that does not overlap with any other points does not yield an additional line in the tooltip.
+
 
 **Warnings and Notes**
 - Confirm that the right side of the webpage between the controls and the chart a note should appear that details how many records with missing and/or non-numeric results were removed.
