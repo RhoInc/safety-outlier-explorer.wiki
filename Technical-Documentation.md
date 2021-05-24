@@ -116,3 +116,11 @@ Clicking a data point will perform 2 actions:
 - Verify that custom marks as well as default marks highlight as expected
 - Verify that custom marks as well as default marks can be clicked
 - Verify that custom marks maintain their visual characteristics, e.g. fill, stroke, etc.
+
+**Grouping**
+- Add the following snippet: groups: [{value_col: 'ARM',label: 'Treatment Group'},{value_col: 'SEX',label: 'Sex'}] and verify that the chart now has a "Group By" control.
+- Confirm that the points and lines are colored by the categories of that group, and that a legend appears at the bottom corresponding to the current grouping and colors.
+- Confirm that when the 'Group by' Control is changed, the chart and legend reflects the new grouping.
+- Add the following snippet: "filters": [{"value_col": "ARM","label": "Treatment Group","start": "Placebo"}] and verify a filter appears with the name 'Treatment Group' that subsets the data appropriately when used.
+- Verify that the dropdown for the the filter does not have an "All" option
+- Verify that on renderering, the chart is already filtered by 'Placebo' and that this is reflected by the drop down
